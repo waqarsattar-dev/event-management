@@ -14,7 +14,7 @@ class EventsController extends Controller
 {
     use CanLoadRelationships;
 
-    private readonly array $relations = ['user', 'attendees', 'attendees.user'];
+    private array $relations = ['user', 'attendees', 'attendees.user'];
 
     /**
      * Display a listing of the resource.
